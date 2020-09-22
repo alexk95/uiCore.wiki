@@ -1,5 +1,4 @@
 # First steps
-
 - Include the <ak_uiAPI.h> file to your code.
 - First call the function: **ak::uiAPI::ini(true);** The parameter true will create a QApplication to enable the event handling when executing
 - After the ini() function was called the UI can be created by using functions of the uiAPI
