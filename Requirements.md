@@ -12,7 +12,14 @@ In the Qt VS Tool options add a new Qt Version with the name: $(QTDIR). This wil
 
 When you want to be able to use the provided batch files the following environment variables should be provided:
 
-**Variable name**	**Purporse**							**Example**
-%UI_CORE_ROOT%		The root directory of this library				...\uiCore
-%DEVENV_ROOT%		The root directory of the development environment		...\Microsoft Visual Studio\2017\Community\Common7\IDE (devenv.exe must be included)
-%QTDIR%			The root directory of the Qt installation			...\Qt\5.11.2\msvc2017_64
+**%UI_CORE_ROOT%**
+The root directory of this library
+(e.g. ...\uiCore)
+
+**%DEVENV_ROOT%**
+The root directory of the development environment
+(e.g. ...\Microsoft Visual Studio\2017\Community\Common7\IDE (devenv.exe must be included))
+
+**%QTDIR%**
+The root directory of the Qt installation
+(e.g. ...\Qt\5.11.2\msvc2017_64)
