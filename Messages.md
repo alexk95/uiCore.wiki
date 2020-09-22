@@ -15,6 +15,9 @@ All the provided events are described by ak::core::eventType.
 - Toggeled to checked()
 - Toggeled to unchecked()
 
+### ColorEditButton
+- Changed()
+
 ### PropertyGrid
 - Changed(item)
 
