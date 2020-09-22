@@ -11,3 +11,5 @@ with:
 - messageType = The messageType that shall be received
 
 Whenever an event occurs at the provided sender the provided notifier will be notified by calling its notify() function.
+
+To learn more about the possible messages for an object see here: **https://github.com/alexk95/uiCore/wiki/Messages**
